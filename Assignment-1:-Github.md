@@ -8,4 +8,13 @@
 
 ## Description
 
-* 
+* Github: GitHub is a web-based Git or version control repository and Internet hosting service. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
+
+## Screen Shots
+
+### These are the images of the graphs generated from the iterations and the tasks created. These are just an simulated example so they do not look realistic.
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture3.PNG?raw=true)
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture4.PNG?raw=true)
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture5.PNG?raw=true)
+### This is how a well maintained project's graph would look like. 
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture6.PNG?raw=true)
