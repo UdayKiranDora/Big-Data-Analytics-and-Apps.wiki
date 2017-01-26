@@ -13,8 +13,11 @@
 ## Screen Shots
 
 ### These are the images of the graphs generated from the iterations and the tasks created. These are just an simulated example so they do not look realistic.
+* Iteration1
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture3.PNG?raw=true)
+* Iteration 2
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture4.PNG?raw=true)
+* Iteration 3
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture5.PNG?raw=true)
 ### This is how a well maintained project's graph would look like. 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/Capture6.PNG?raw=true)
