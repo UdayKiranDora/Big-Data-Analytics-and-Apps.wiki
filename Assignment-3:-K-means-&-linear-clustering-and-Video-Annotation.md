@@ -30,8 +30,10 @@ Next we look at the method of K- means method teh k means method uses clustering
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/c.PNG?raw=true)
 
 ***
-Now we come to the point of 
-![](https://drive.google.com/file/d/0B5Uqkx1dbkIITzJTNlFnM0d6N00/view?usp=sharing)
+Now we come to the point of video Annotations. The program for the video annotations works in this way. 
+
+#step1: The input video is split into frames.
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/j.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture3.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture4.PNG?raw=true)
