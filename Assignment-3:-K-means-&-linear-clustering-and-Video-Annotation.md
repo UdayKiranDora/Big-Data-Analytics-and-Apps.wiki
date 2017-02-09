@@ -30,7 +30,8 @@ Next we look at the method of K- means method teh k means method uses clustering
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/c.PNG?raw=true)
 
 ***
-
+Now we come to the point of 
+![](https://drive.google.com/file/d/0B5Uqkx1dbkIITzJTNlFnM0d6N00/view?usp=sharing)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture3.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture4.PNG?raw=true)
