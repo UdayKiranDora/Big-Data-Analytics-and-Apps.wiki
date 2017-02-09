@@ -35,7 +35,7 @@ Next, we look at the method of K- means method the k means method uses clusterin
 
 Now we come to the point of video Annotations. The program for the video annotations works in this way. 
 
-### step1: The input video is split into frame, each and every fram is extracted from the video, of which a few key frames are chosen to be annotated. These key frames may be change in scenes and such.
+### step1: The input video is split into frames, each and every frame is extracted from the video, of which a few key frames are chosen to be annotated. These key frames may change from scenes to scene and such.
 
 Below are the frames generated from the video. 
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/j.PNG?raw=true)
@@ -43,7 +43,7 @@ Below are the frames generated from the video.
 And these are the main frames. 
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%201/Capturej.PNG?raw=true)
 
-These selected framesknown as mainframes are annotated for summarizaton.
+These selected frames known as mainframes are annotated for summarization.
 These are the annotated main frame images
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/1.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/2.PNG?raw=true)
@@ -52,8 +52,18 @@ These are the annotated main frame images
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/5.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/6.PNG?raw=true)
 
-If the main frame selection is done a bit more lineantly then this is how the output will look.
+Along with the annotations are the confidence rates of the particular annotation
+![](https://github.com/UdayKiranDora/ASEa/blob/master/kj.PNG?raw=true)
+
+If the main frame selection is done a bit more leniently then this is how the output will look.
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture.PNG?raw=true)
+
+## Summarization
+
+Let us summarize the video based on the confidence intervals of each main frame.
+
+The video is set in an **underwater** location in the **ocean** filled with  **fish**, **coral reefs** and other ** exotic marine wildlife**. The **aquatic** life and **ecosystem** filled with **colours** prevails with **no persons** around. The **light** from above perforates the **saltwater sea** shining upon the **beautiful deep diving** sealife. A place perfect for travel in **vacation** for **snorkeling, scuba diving** or a trip in **submarine**
+***
 
 Here is an another example
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%203/Documentation/Capture3.PNG?raw=true)
