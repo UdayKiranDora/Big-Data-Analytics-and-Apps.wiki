@@ -6,6 +6,8 @@
 
 #Description
 In this assignment, we perform classification by using the decision tree. We provide a set of training data of various images and then test it using some test data.
+
+The images that I take in as 
 These are the images chosen to do the classification on. The images are taken in as the input and classification are done.
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/Capture.PNG?raw=true)
 The classification need not always be true as the model does not have a 100% accuracy. As we see here in a data set is wrongly classified.
