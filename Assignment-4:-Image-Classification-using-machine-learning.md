@@ -8,15 +8,23 @@
 In this assignment, we perform classification by using the decision tree algorithm. We provide a set of training data
 samples of various images to the algorithm. The algorithm learns using the training data samples and tries to correctly classify the test sample images into their own respective classes.
 
-The images that I take in as 
-These are the images chosen to do the classification on. The images are taken in as the input and classification are done.
+These are the image data sets that I have chosen to do the classification on. So these are the classes that images should be classified into. The algorithm is provided with two-thirds of these class images as training data sets to learn. Now, one-third of the images are given as test data input and now classification is done based on the training data set experience.
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/Capture.PNG?raw=true)
-The classification need not always be true as the model does not have a 100% accuracy. As we see here in a data set is wrongly classified.
-![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/1.png?raw=true)
-Here again, the model can't always be wrong. we see here that the data set is correctly classified.
+
+The model predicts an eagle image correctly and classifies it into eagle class. So, the model we obtained is effective and classifying the test data successfully.
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/2.png?raw=true)
+
+But here again, finding a perfect model is not so easy as the classification need not always be true As we see here, test data set bulb is wrongly classified. Even though we have wrong classifications we overlook that if the overall accuracy rate is high enough to pass the model as a good one. But usually a model with highest accuracy rate with a certain threshold value is considered and is said to fit the data correctly.
+
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/1.png?raw=true)
+
 This is one of the histogram generated.
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/5.png?raw=true)
+
 here we see the confusion matrix, the accuracy of the model is 85%.
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/4.png?raw=true)
 
