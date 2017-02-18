@@ -20,11 +20,11 @@ But here again, finding a perfect model is not so easy as the classification nee
 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/1.png?raw=true)
 
-This is one of the histogram generated.
+This is a sample of how a histogram is generated for the image data set. Here histograms are used to plot the data sets which have been correctly classified and also the data sets which have been wrongly classified. Just by looking at the histograms generated we can understand which class data sets have been correctly classified in the highest share and also for which class highest share of wrong classifications were made. So, histograms give us an analytical perspective of the model by graphical representation.
 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%204/doucumentation/5.png?raw=true)
 
-here we see the confusion matrix, the accuracy of the model is 85%.
+Finally, in the end we have the confusion matrix and accuracy rate as the output for the model obtained. These two outputs let us know how best the model fits data and the accuracy rate of model for correctly classifying the test image data sets. Even from confusion matrix which is plotted for observed versus obtained results we can know the performance rate of model. If non diagonal elements of the matrix are zero and diagonal elements are non zero then it is a perfectly accurate model. But in practice, a somewhat similar matrix is ideal enough to classify the data correctly in most cases.
 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%201/Documentation/4.png?raw=true)
 
