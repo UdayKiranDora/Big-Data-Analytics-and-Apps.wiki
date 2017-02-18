@@ -5,7 +5,8 @@
 1.Spark Programming: Write a spark program for the following Machine Learning Tasks.Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained. In  the  Wiki  Page,  include  a  brief  description  of  your  dataset  and  purpose  behind  image  classification problem
 
 #Description
-In this assignment, we perform classification by using the decision tree. We provide a set of training data of various images and then test it using some test data.
+In this assignment, we perform classification by using the decision tree algorithm. We provide a set of training data
+samples of various images to the algorithm. The algorithm learns using the training data samples and tries to correctly classify the test sample images into their own respective classes.
 
 The images that I take in as 
 These are the images chosen to do the classification on. The images are taken in as the input and classification are done.
