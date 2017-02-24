@@ -75,11 +75,19 @@ As the application is not perfect the predictions can be sometimes wrong.
 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/9.PNG?raw=true)
 
-3. This is the application of google assitant. This is created using APi.ai service form google.
+3. This is the application of google assistant. This is created using APi.ai service from google.
 
-![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/14.png?raw=true)
+This is the agent page. Here we create the agent ie CorSiriTana
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/15.png?raw=true)
+
+These are the intents created in the application
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/14.png?raw=true)
+
+This is the JSON created in the application
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/13.png?raw=true)
+
+This is the interaction window where we can interact with the application.
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/10.png?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/11.png?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/12.png?raw=true)
-![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/13.png?raw=true)
+
