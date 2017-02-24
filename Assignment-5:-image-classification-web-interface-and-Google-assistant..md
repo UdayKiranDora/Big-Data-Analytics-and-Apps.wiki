@@ -9,7 +9,7 @@
 3.Google Conversion Actions API Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial. 
 
 #Description
-1. In this assignment, we perform classification by using the decision tree algorithm. We provide a set of training data
+In this assignment, we perform classification by using the random forest algorithm. We provide a set of training data
 samples of various images to the algorithm. The algorithm learns using the training data samples and tries to correctly classify the test sample images into their own respective classes.
 
 These are the image data sets that I have chosen to do the classification on. So these are the classes that images should be classified into. The algorithm is provided with two-thirds of these class images as training data sets to learn. Now, one-third of the images are given as test data input and now classification is done based on the training data set experience.
