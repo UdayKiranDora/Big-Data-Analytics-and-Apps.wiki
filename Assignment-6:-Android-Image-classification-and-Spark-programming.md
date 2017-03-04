@@ -1,11 +1,17 @@
 ### Name:Uday Kiran Dora
 ### Class Id:35
-# Assignment 4
+# Assignment 6
 ## Question:
 Write a spark program for the following Machine Learning Task. Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.
 
-Sceenshots: 
+Sceenshots:
+
+This is the confusion matrix output obtained when we implemented two classification algorithms. The result we got is same for both decision trees and random forests as it is a small dataset but we can see the variation if we perform for larger datsets because random forests exhibit all possible solutions for a given problem set where as in contrast decision tree gives out the optimal solution.
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/uuu.PNG?raw=true)
+
+The image detection and classification is done and you can see that the detected objects are highlighted usin a red polygon. The small pink dots stick on the object and move along with the object i.e. they recognize not only the object but also it's movement in the environment.
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/1.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/2.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/3.jpg?raw=true)
