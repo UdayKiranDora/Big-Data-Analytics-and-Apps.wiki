@@ -18,5 +18,8 @@ The image detection and classification is done and you can see that the detected
 Below you can see the output images of both Spark and Clarifai API. In the first image as you can see the Spark API recognizes the image and highlights the object zone. Apart from that it also classifies the image correctly by giving out annotations about with it along with its confidence values given respectively for every annotation.
 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/3.jpg?raw=true)
+
+These are the output images of Clarifai API. Here we upload a photo from gallery or take a photo form camera and then perform image analysis and classifications using Clarifai API to give annotations and based on the highest confidence value we can estimate what the image is about.
+ 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/4.jpeg?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/5.jpeg?raw=true)
