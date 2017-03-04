@@ -10,10 +10,14 @@ This is the confusion matrix output obtained when we implemented two classificat
 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/uuu.PNG?raw=true)
 
-The image detection and classification is done and you can see that the detected objects are highlighted usin a red polygon. The small pink dots stick on the object and move along with the object i.e. they recognize not only the object but also it's movement in the environment.
+The image detection and classification is done and you can see that the detected objects are highlighted using a red polygon. The small pink dots stick on the object and move along with the object i.e. they recognize not only the object but also it's movement in the environment.
 
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/1.PNG?raw=true)
+
+Below you can see the output images of both Spark and Clarifai API. In the first image as you can see the Spark API recognizes the image and highlights the object zone. Apart from that it also classifies the image correctly by giving out annotations about with it along with its confidence values given respectively for every annotation.
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/2.PNG?raw=true)
+
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/3.jpg?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/4.jpeg?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%206/Documentation/5.jpeg?raw=true)
