@@ -20,6 +20,10 @@ This is the code used to retrieve the data.
 
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture2.PNG?raw=true)
 
+These are the outputs of test and error.
+
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture.PNG?raw=true)
+
+This is the plot generated.
 
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture1.PNG?raw=true)
