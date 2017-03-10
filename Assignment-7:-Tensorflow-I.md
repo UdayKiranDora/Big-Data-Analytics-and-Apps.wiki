@@ -12,8 +12,14 @@ c.Implement cross-validation (Optional)In the Wiki Page, include a brief descrip
 
 # Screenshot
 
-![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture2.PNG?raw=true)
+The data set used in this assignment to construct the plot using Tensorflow.
+
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture4.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture3.PNG?raw=true)
+
+This is the code used to retrieve the data.
+
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture2.PNG?raw=true)
+
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture.PNG?raw=true)
+
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/Capture1.PNG?raw=true)
