@@ -7,3 +7,10 @@
 
 2.Develop a Cardboard App that is relevant to your own project360 Video Viewer with an additional feature such as  a.Spatial audio:  i.https://developers.google.com/vr/android/spatial-audioii.https://developers.google.com/vr/ios/ndk/reference/group/audiob.Head tracking. i.https://developers.google.com/vr/ios/ndk/reference/group/headtracking c.User input event handling. i.https://developers.google.com/vr/android/samples/treasure-hunt#handling_inputs d.Game:  i.https://developers.google.com/vr/android/samples/treasure-hunt 
 
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/1.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/2.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/3.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/4.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/Capture.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/convert%20to%20MNIST.JPG?raw=true)
+
