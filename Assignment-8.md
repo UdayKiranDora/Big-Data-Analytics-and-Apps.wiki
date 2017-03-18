@@ -11,9 +11,9 @@
 ## The conversion to MNIST data set
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/convert%20to%20MNIST.JPG?raw=true)
 ## Training code
-![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/01.PNG?raw=true)
-## Testing Code
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/03.PNG?raw=true)
+## Testing Code
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/01.PNG?raw=true)
 ## Outopt
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/02.PNG?raw=true)
 ## Tensor Board Outputs and graph
