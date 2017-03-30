@@ -24,4 +24,5 @@ a.Web application for Visual Question answering
 b.Connect the web application to TensorFlow API 
 c.(Bonus) conversation Q/A application using Google Conversion API
 
-
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/scss/6.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-3/blob/master/source/scss/8.png?raw=true)
