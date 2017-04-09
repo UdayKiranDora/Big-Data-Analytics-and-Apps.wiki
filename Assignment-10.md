@@ -23,7 +23,6 @@ b.Connect the web application to TensorFlow API
 c.(Bonus) conversation Q/A application using Google Conversation Action AP
 
 
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/data1.PNG)
 
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/data2.PNG?raw=true)
 
