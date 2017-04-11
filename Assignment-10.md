@@ -32,7 +32,7 @@ c.(Bonus) conversation Q/A application using Google Conversation Action AP
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/train3.PNG)
 
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/output_labels.PNG)
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%2010/Documentation/output_labels.PNG?raw=true)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/ouput1.PNG)
 
@@ -42,4 +42,4 @@ c.(Bonus) conversation Q/A application using Google Conversation Action AP
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/ouput4.PNG)
 
-![](https://github.com/UdayKiranDora/ASEa/blob/master/que2_1.PNG?raw=true)
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%2010/Documentation/que2_1.PNG?raw=true)
