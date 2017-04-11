@@ -9,15 +9,14 @@ a.Retrain Inception Model final layer for Image Dataset that is not covered in c
 b.Visualisations (Tensor Board): training, loss, weights etc. and validation 
 c.Report Confusion Matrix for training and validation/testing.  
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/1.PNG)
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%209/Documentation/3.PNG?raw=true)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/2.PNG)
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%209/Documentation/5.PNG?raw=true)
+
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%209/Documentation/Main_graph.PNG?raw=true)
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/3.PNG)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/4.PNG)
-
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/5.PNG)
 
 2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
 a.Web application for Visual Question answering
