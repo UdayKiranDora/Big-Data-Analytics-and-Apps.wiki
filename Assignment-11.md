@@ -15,7 +15,10 @@ In the Wiki Page, include a brief description of your dataset and your approach/
       b.Develop Q & A that is related to your project.
 
 Screenshots:
+Question 1
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%2011/Documentation/17916203_1233436683441484_1912179406_o.png?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%2011/Documentation/17948664_1233436696774816_1568583349_o.png?raw=true)
+
+Question 2
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%2011/Documentation/Web_simulator.JPG?raw=true)
 ![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%2011/Documentation/m.PNG?raw=true)
